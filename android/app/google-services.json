@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "781696608309",
+    "project_id": "repixel-34d35",
+    "storage_bucket": "repixel-34d35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:781696608309:android:0b65ac61d713382b20a97c",
+        "android_client_info": {
+          "package_name": "com.example.repixel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCAONt30McN_4JDXKz9hH54vYVU62mD0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
